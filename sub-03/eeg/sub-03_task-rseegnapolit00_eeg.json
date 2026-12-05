@@ -1,0 +1,18 @@
+{
+  "TaskName": "rseegnapolit00",
+  "Manufacturer": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 512.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 1235.998046875,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 19,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 1,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0
+}
