@@ -9,13 +9,14 @@
   "SourceDatasets": [
     {
       "DOI": "10.17632/6jn36v666s.1",
-      "URL": "https://data.mendeley.com/datasets/6jn36v666s/1"
+      "URL": "https://data.mendeley.com/datasets/6jn36v666s/1",
+      "Version": "Mendeley Data 6jn36v666s version 1 (files as downloaded 2026-12-05)"
     }
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1016/j.clinph.2020.09.004",
     "https://data.mendeley.com/datasets/6jn36v666s/1"
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }

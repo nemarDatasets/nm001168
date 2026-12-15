@@ -1,3 +1,7 @@
+1.0.2 2026-12-15
+  - SourceDatasets: added Version (Mendeley Data 6jn36v666s version 1; files as downloaded 2026-12-05). Name, README H1 and catalog title unchanged (verbatim upstream Mendeley title). No recording data changed.
+  - Ethics: linked paper (10.1016/j.clinph.2020.09.004, paywalled; EuropePMC has no full text) checked for a verbatim ethics-committee approval quote; none accessible, so EthicsApprovals remains absent as README states.
+
 1.0.1 2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
