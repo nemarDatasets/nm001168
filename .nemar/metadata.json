@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "raw data-Abnormalities of resting-state EEG in patients with prodromal and overt dementia with Lewy bodies: Relation to clinical symptoms",
-  "description": "Resting-state EEG recordings from a small subset of participants (4 subject labels) drawn from a study of prodromal and overt dementia with Lewy bodies. The data are a signal-identical BIDS conversion of the Mendeley Data release that accompanies a Clinical Neurophysiology paper relating resting-state EEG abnormalities to clinical symptoms. Recordings are in EDF format at 128 Hz, with about 0.9 hours of data in total.",
-  "methods_description": "Resting-state EEG recordings were converted from the upstream EDF files to BIDS without filtering, resampling or channel removal. Only header date, patient and recording fields were anonymised. The sampling frequency is 128 Hz.",
+  "description": "A BIDS-formatted subset of resting-state EEG recordings from patients studied in research on prodromal and overt dementia with Lewy bodies. It contains four EDF recordings, each with 19 scalp EEG channels in an extended 10/20 layout plus EOG, ECG and EMG channels, sampled at 128 or 512 Hz. The data derive from a Mendeley Data release associated with a Clinical Neurophysiology study relating EEG abnormalities to clinical symptoms.",
+  "methods_description": "Continuous resting-state EEG was recorded with 19 scalp electrodes (extended 10/20 layout), 2 EOG channels, 1 ECG channel and 1 EMG channel. Sampling rates were 128 Hz (sub-01, sub-02) and 512 Hz (sub-03, sub-04). EDF files were carried over unchanged from the source record, with header fields anonymised.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,10 +14,7 @@
       "term": "EEG"
     },
     {
-      "term": "resting-state"
-    },
-    {
-      "term": "dementia with Lewy bodies"
+      "term": "resting state"
     },
     {
       "term": "Lewy Body Disease",
@@ -25,9 +22,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D020961"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "dementia with Lewy bodies"
     },
     {
       "term": "prodromal dementia"
@@ -42,7 +37,7 @@
     {
       "identifier": "10.1016/j.clinph.2020.09.004",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001168",
@@ -71,5 +66,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "3d9178b90e66776d568b3cc9ec596e7d9d2948211338ef7bb9c85967935005e4"
+  "source_hash": "559a3d17a5abfcc90e8cdcc60e11ea51fcc3f04b5432a82499b05840dfea9897"
 }
