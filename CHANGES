@@ -1,8 +1,17 @@
-1.0.2 2026-12-15
+1.0.3	2026-12-20
+  - README: removed generic multi-format converter wording; the recordings are EDF only (4 .edf files), not BrainVision.
+  - README: stated the actual sampling rates from the sidecars (128 Hz for sub-01 and sub-02; 512 Hz for sub-03 and sub-04), the 23 channels per recording (19 EEG, 2 EOG, 1 ECG, 1 EMG), and the exact counts (4 participants, 4 recordings).
+  - README: explained why no events.tsv files exist (resting-state recordings with no event markers).
+  - README: added a Directory layout section matching the files on disk (LICENSE, participants.tsv/json, sub-*/ files, derivatives/neuralreport/).
+  - README: corrected the Conversion section, which gave only 128 Hz.
+  - LICENSE: added the NEMAR CC-BY-4.0 licence text matching dataset_description.json.
+  - Ethics: added the verbatim institutional Ethics Committee / IRB approval statement from Pascarelli et al. (2020, doi:10.1016/j.clinph.2020.09.004), taken from the open author manuscript (https://hdl.handle.net/11573/1477827), as EthicsApprovals in dataset_description.json and an Ethics section in README; added the manuscript handle to ReferencesAndLinks. No recording data changed.
+
+1.0.2	2026-12-15
   - SourceDatasets: added Version (Mendeley Data 6jn36v666s version 1; files as downloaded 2026-12-05). Name, README H1 and catalog title unchanged (verbatim upstream Mendeley title). No recording data changed.
   - Ethics: linked paper (10.1016/j.clinph.2020.09.004, paywalled; EuropePMC has no full text) checked for a verbatim ethics-committee approval quote; none accessible, so EthicsApprovals remains absent as README states.
 
-1.0.1 2026-12-05
+1.0.1	2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
   - generated factual overview section from dataset metadata.
@@ -11,5 +20,5 @@
   - added factual at-a-glance summary.
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
-1.0.0 2026-12-05
+1.0.0	2026-12-05
   - NEMAR BIDS conversion of raw data-Abnormalities of resting-state EEG in patients with prodromal and overt dementia with Lewy bodies: Relation to clinical symptoms (DOI 10.17632/6jn36v666s.1): recordings converted without altering the signals.

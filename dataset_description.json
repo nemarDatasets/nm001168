@@ -6,6 +6,9 @@
   "Authors": [
     "Giuseppe Noce"
   ],
+  "EthicsApprovals": [
+    "Local institutional Ethics Committee approved the present observational study. All experiments were performed with the informed and overt consent of each participant or caregiver, in line with the Code of Ethics of the World Medical Association (Declaration of Helsinki) and the standards established by the local Institutional Review Board."
+  ],
   "SourceDatasets": [
     {
       "DOI": "10.17632/6jn36v666s.1",
@@ -15,8 +18,9 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1016/j.clinph.2020.09.004",
+    "https://hdl.handle.net/11573/1477827",
     "https://data.mendeley.com/datasets/6jn36v666s/1"
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
